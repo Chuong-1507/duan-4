@@ -1,0 +1,113 @@
+body {
+    font-family: "Times New Roman";
+}
+
+.container {
+    width: 1000px;
+    margin: auto;
+    color:blueviolet
+}
+
+h1 {
+    text-align: center;
+    color: rgb(216, 131, 131);
+}
+
+h3 {
+    text-align: center;
+    color: rgb(182, 91, 91);
+}
+
+.question {
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+}
+
+fieldset {
+    margin-top: 20px;
+    padding: 15px;
+}
+
+legend {
+    font-size: 20px;
+    
+   color: black;
+}
+
+
+.skills {
+    display: flex;
+    justify-content: space-between;
+    color:rgb(68, 82, 82);
+}
+
+.col {
+    width: 48%;
+}
+
+.col label {
+    display: block;
+    margin: 5px 0;
+}
+
+
+.ykien {
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    color: black;
+}
+
+.ykien textarea {
+    width: 600px;
+    height: 60px;
+    margin-left: 10px;
+}
+
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.form-table {
+    display: table;
+}
+
+.row {
+    display: table-row;
+    color: black;
+}
+
+.cell {
+    display: table-cell;
+    padding: 8px;
+}
+
+.label {
+    width: 120px;
+}
+
+
+.img img {
+    width: 200px;
+}
+
+
+.btn {
+    text-align: right;
+    margin-top: 15px;
+}
+
+button {
+    padding: 5px 10px;
+}
+#loichao{
+    font-size: 40px;
+    color: orange;
+    text-align: center;
+justify-content: center;
+}

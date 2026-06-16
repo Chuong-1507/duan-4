@@ -1,0 +1,56 @@
+body {
+    font-family: "Times New Roman";
+    background: #ffffff;
+}
+
+.container {
+    width: 100%;
+    margin: 0;
+}
+
+/* TIÊU ĐỀ CĂN GIỮA */
+h1 {
+    text-align: center;
+    color: rgb(177, 28, 28);
+    font-size: 40px;
+}
+
+/* GẠCH NGANG CĂN GIỮA */
+hr {
+    width: 60%;
+    margin: 20px auto;
+}
+
+/* NỘI DUNG SÁT LỀ */
+p {
+    font-size: 20px;
+    text-align: justify;
+    color: grey;
+    margin: 0;
+}
+
+.content {
+    display: flex;
+    margin-top: 22px;
+}
+
+.left img {
+    width: 300px;
+}
+
+.right {
+    margin-left: 40px;
+}
+
+ol {
+    font-size: 22px;
+}
+
+.right ol li:hover {
+    color: blue;
+}
+
+a {
+    color: blue;
+    text-decoration: underline;
+}
